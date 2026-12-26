@@ -6,6 +6,7 @@
   <meta name="description" content="Contact Twin Cities Animal Rescue about adopting, fostering, or volunteering.">
   <title>Contact | Twin Cities Animal Rescue</title>
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
   <header>
@@ -26,16 +27,18 @@
     <section>
       <h2>Send Us a Message</h2>
       <p>Fields marked "required" must be filled in.</p>
-      <form action="#" method="post">
+      <form id="contact-form" action="#" method="post">
         <fieldset>
           <legend>Your Information</legend>
           <p>
             <label for="name">Name (required)</label>
-            <input type="text" id="name" name="name" autocomplete="name" required>
+            <input type="text" id="name" aria-describedby="name-error" name="name" autocomplete="name" required>
+            <span class="error" id="name-error"></span>
           </p>
           <p>
             <label for="email">Email (required)</label>
-            <input type="email" id="email" name="email" autocomplete="email" required>
+            <input type="email" id="email" aria-describedby="email-error" name="email" autocomplete="email" required>
+            <span class="error" id="email-error"></span>
           </p>
         </fieldset>
 
@@ -43,12 +46,14 @@
           <legend>How You Want to Help</legend>
           <p>
             <label for="interest">Interest type (required)</label>
-            <select id="interest" name="interest" required>
+            <select id="interest" aria-describedby="interest-error" name="interest" required>
               <option value="">Choose one</option>
               <option value="adopt">Adopt</option>
               <option value="foster">Foster</option>
               <option value="volunteer">Volunteer</option>
             </select>
+            <span class="error" id="interest-error"></span>
+            <span class="note" id="saved-note"></span>
           </p>
           <p>
             <label for="availability">Availability</label>
@@ -65,11 +70,13 @@
           </p>
           <p>
             <label for="message">Message (required)</label>
-            <textarea id="message" name="message" rows="5" cols="40" required></textarea>
+            <textarea id="message" aria-describedby="message-error" name="message" rows="5" cols="40" required></textarea>
+            <span class="error" id="message-error"></span>
           </p>
         </fieldset>
 
         <p><button type="submit">Send Message</button></p>
+        <p id="form-status" role="status"></p>
       </form>
     </section>
 

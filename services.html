@@ -6,6 +6,7 @@
   <meta name="description" content="Learn how to adopt, foster, or volunteer with Twin Cities Animal Rescue.">
   <title>Services | Twin Cities Animal Rescue</title>
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
   <header>
@@ -22,6 +23,25 @@
 
   <main>
     <h1>Our Services</h1>
+
+    <section id="help-tool">
+      <h2>Find Your Best Way to Help</h2>
+      <p>Which one sounds most like you?</p>
+      <div class="choices">
+        <button type="button" class="choice" data-choice="adopt" aria-pressed="false">I want a pet for life</button>
+        <button type="button" class="choice" data-choice="foster" aria-pressed="false">I can care for a pet for a short time</button>
+        <button type="button" class="choice" data-choice="volunteer" aria-pressed="false">I have a few free hours</button>
+      </div>
+      <div class="help-result" aria-live="polite">
+        <p id="result-hint">Pick a button to see your match.</p>
+        <div id="help-details" hidden>
+          <h3 id="result-title">Your Match</h3>
+          <p id="result-text"></p>
+          <ol id="result-steps"></ol>
+          <p><a href="contact.html">Go to the contact form</a></p>
+        </div>
+      </div>
+    </section>
 
     <section id="adopt">
       <h2>Adoption Process</h2>
