@@ -1,0 +1,236 @@
+/* Twin Cities Animal Rescue
+   Colors: cream #FFF8F0, brown #6B3E26, peach #D88C5A, charcoal #2F2A26
+   Fonts: Georgia for headings, Arial for all other text */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #FFF8F0;
+  color: #2F2A26;
+  font-family: Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* Header and menu */
+header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem;
+  background-color: #6B3E26;
+  color: #FFF8F0;
+}
+
+.site-name {
+  margin: 0;
+  font-family: Georgia, serif;
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+nav a {
+  display: block;
+  padding: 0.5rem 0.6rem;
+  border-radius: 6px;
+  color: #FFF8F0;
+  text-decoration: none;
+}
+
+nav a:hover,
+nav a[aria-current="page"] {
+  background-color: #D88C5A;
+  color: #2F2A26;
+}
+
+/* Main content */
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+section {
+  margin-bottom: 2.5rem;
+}
+
+h1,
+h2 {
+  color: #6B3E26;
+  font-family: Georgia, serif;
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: 2rem;
+}
+
+h2 {
+  padding-bottom: 0.4rem;
+  border-bottom: 3px solid #D88C5A;
+  font-size: 1.6rem;
+}
+
+main a {
+  color: #6B3E26;
+  font-weight: bold;
+}
+
+img,
+video {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+figure {
+  margin: 1.5rem 0;
+}
+
+figcaption {
+  margin-top: 0.5rem;
+  font-style: italic;
+}
+
+/* Cards */
+.cards {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 0;
+  list-style: none;
+}
+
+.cards li {
+  flex: 1;
+  padding: 1.25rem;
+  border: 2px solid #D88C5A;
+  border-radius: 8px;
+}
+
+.impact li {
+  text-align: center;
+}
+
+.impact strong {
+  display: block;
+  color: #6B3E26;
+  font-family: Georgia, serif;
+  font-size: 2.5rem;
+  line-height: 1.2;
+}
+
+/* Form */
+fieldset {
+  margin: 0 0 1.5rem;
+  padding: 1rem 1.25rem;
+  border: 2px solid #D88C5A;
+  border-radius: 8px;
+}
+
+legend {
+  padding: 0 0.5rem;
+  color: #6B3E26;
+  font-family: Georgia, serif;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.3rem;
+  font-weight: bold;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid #6B3E26;
+  border-radius: 6px;
+  background-color: #FFF8F0;
+  color: #2F2A26;
+  font: inherit;
+}
+
+button,
+main .button {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 6px;
+  background-color: #D88C5A;
+  color: #2F2A26;
+  font: inherit;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+button:hover,
+main .button:hover {
+  background-color: #6B3E26;
+  color: #FFF8F0;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #D88C5A;
+  outline-offset: 2px;
+}
+
+/* Footer */
+footer {
+  padding: 1.5rem 2rem;
+  background-color: #6B3E26;
+  color: #FFF8F0;
+  text-align: center;
+}
+
+/* Larger screens (mobile-first: phone styles above, wider layout here) */
+@media (min-width: 700px) {
+  header {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 1rem 2rem;
+  }
+
+  nav ul {
+    gap: 0.5rem;
+  }
+
+  nav a {
+    padding: 0.5rem 1rem;
+  }
+
+  main {
+    padding: 2rem;
+  }
+
+  h1 {
+    font-size: 2.5rem;
+  }
+
+  .cards {
+    flex-direction: row;
+  }
+}
